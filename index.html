@@ -98,8 +98,10 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .v-partelo .wm{position:absolute;left:0;right:0;top:9%;text-align:center;font:800 clamp(64px,8.6vw,124px)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em;color:#fff;white-space:nowrap}
 .v-partelo .wm i{font-style:normal;color:#e4df2c}
 .v-partelo img{position:relative;z-index:1;height:72%;max-height:330px;width:auto;margin-bottom:6%;filter:drop-shadow(0 24px 30px rgb(0 0 0/.6))}
-.soon{border:2px dashed var(--line);border-radius:28px;padding:26px 28px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;color:var(--mut)}
-.soon b{color:var(--ink);font:800 24px/1.1 "Bricolage Grotesque",sans-serif}
+.v-nb{background:#e3170a;color:#fff;min-height:340px;align-content:center;gap:6px}
+.v-nb .km{font:800 clamp(64px,8vw,116px)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em}
+.v-nb .km small{font-size:.32em;letter-spacing:0;margin-left:6px}
+.v-nb .city{font:800 clamp(22px,2.4vw,30px)/1 "Bricolage Grotesque",sans-serif;text-transform:uppercase;letter-spacing:.08em;opacity:.9}
 /* experience */
 .xp{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .xp>li{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
@@ -123,6 +125,11 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
 .row b{font-weight:800}.row span{color:var(--mut);text-align:right}
+.tt{display:grid}
+.tt>div{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 16px;align-items:center;border-top:1px solid var(--line);padding:12px 0}
+.tt>div:first-child{border-top:0;padding-top:4px}
+.tt b{font-weight:800}
+.tt em{font-style:normal;color:var(--mut);font-size:15px;align-self:center}
 .tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .tools li{display:flex;align-items:center;gap:12px;background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 12px;font-weight:800;transition:transform .15s,border-color .15s}
 .tools li:hover{transform:translateY(-3px);border-color:#e3170a}
@@ -145,7 +152,7 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .go{background:#e3170a;color:#fff;border-top:0}
 .go h2{font-size:clamp(64px,15vw,220px);line-height:.85}
 .go p{font-size:20px;max-width:40ch;margin:20px 0 0;color:#ffe3e0}
-.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:36px}
 .cc{background:#fff;color:#111;border-radius:20px;padding:20px 22px;display:grid;gap:6px;text-decoration:none;transition:transform .15s}
 .cc:hover{transform:translateY(-3px)}
 .cc small{font-weight:800;color:#e3170a;font-size:14px}
@@ -154,7 +161,7 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 footer{background:var(--ink);color:var(--paper);font-size:14px;padding-block:22px}
 footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}.hero,.about,.next,.pj{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}.photo{width:min(80%,340px)}.nav a{display:none}.xp>li{grid-template-columns:minmax(0,1fr);gap:10px}.pj .vis{min-height:260px}}
-@media(max-width:640px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools li{padding:8px;gap:8px;font-size:15px}.tools svg{width:32px;height:32px}body{font-size:16px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.sk,.side,.cgrid{grid-template-columns:minmax(0,1fr)}.tick div{font-size:22px}.pj dl div{grid-template-columns:minmax(0,1fr);gap:2px}.label{left:-6px}.sticker{right:-6px}}
+@media(max-width:640px){.tt>div{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools li{padding:8px;gap:8px;font-size:15px}.tools svg{width:32px;height:32px}body{font-size:16px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.sk,.side,.cgrid{grid-template-columns:minmax(0,1fr)}.tick div{font-size:22px}.pj dl div{grid-template-columns:minmax(0,1fr);gap:2px}.label{left:-6px}.sticker{right:-6px}}
 @media(prefers-reduced-motion:reduce){.tick div{animation:none}html{scroll-behavior:auto}.btn,.cc,.faq summary::after{transition:none}}
 </style>
 </head>
@@ -173,7 +180,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="hero">
     <div>
       <h1><span>Miquel</span><span class="b">Terreu</span></h1>
-      <p class="role"><span lang="ca">Estudiant de <b>marketing</b> a Barcelona. Entenc el client des de la botiga i <mark>aprenc marketing</mark> a la universitat.</span><span lang="es">Estudiante de <b>marketing</b> en Barcelona. Entiendo al cliente desde la tienda y <mark>aprendo marketing</mark> en la universidad.</span></p>
+      <p class="role"><span lang="ca">Estudiant de <b>marketing</b> a Barcelona. Entenc el client des de la botiga i <mark>estudio marketing</mark> a la universitat.</span><span lang="es">Estudiante de <b>marketing</b> en Barcelona. Entiendo al cliente desde la tienda y <mark>estudio marketing</mark> en la universidad.</span></p>
       <div class="ctas">
         <a class="btn" href="#projectes"><span lang="ca">Mira els projectes</span><span lang="es">Mira los proyectos</span> →</a>
         <a class="btn alt" lang="ca" href="cv-miquel-terreu-ca.pdf" data-cv download target="_blank" rel="noopener">Descarrega el CV ↓</a><a class="btn alt" lang="es" href="cv-miquel-terreu-es.pdf" data-cv download target="_blank" rel="noopener">Descarga el CV ↓</a>
@@ -204,7 +211,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
     <div class="story">
       <p><span lang="ca">Vaig començar amb un cicle de comerç a La Salle Barceloneta. Després vaig fer el superior de Marketing i Publicitat, unes pràctiques d'Erasmus+ a Atenes i unes altres de comunicació a TOUR21. Ara estudio el grau a l'EUM mentre treballo a New Balance.</span><span lang="es">Empecé con un ciclo de comercio en La Salle Barceloneta. Después hice el superior de Marketing y Publicidad, unas prácticas de Erasmus+ en Atenas y otras de comunicación en TOUR21. Ahora estudio el grado en la EUM mientras trabajo en New Balance.</span></p>
-      <p><span lang="ca">Treballar de cara al públic m'ha ensenyat a escoltar abans de vendre i a entendre què busca cada persona. Soc proper, m'agrada treballar en equip i tinc ganes d'aprendre de gent amb més experiència.</span><span lang="es">Trabajar de cara al público me ha enseñado a escuchar antes de vender y a entender qué busca cada persona. Soy cercano, me gusta trabajar en equipo y tengo ganas de aprender de gente con más experiencia.</span></p>
+      <p><span lang="ca">Treballar de cara al públic m'ha ensenyat a escoltar abans de vendre i a entendre què busca cada persona. Soc proper i m'agrada treballar en equip.</span><span lang="es">Trabajar de cara al público me ha enseñado a escuchar antes de vender y a entender qué busca cada persona. Soy cercano y me gusta trabajar en equipo.</span></p>
       <ul class="facts">
         <li><b><span lang="ca">Ara</span><span lang="es">Ahora</span></b><span>New Balance · EUM</span></li>
         <li><b><span lang="ca">Idiomes</span><span lang="es">Idiomas</span></b><span>CA · ES · EN</span></li>
@@ -259,7 +266,15 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <a class="btn" href="https://miquelterreu.github.io/partelo/" target="_blank" rel="noopener"><span lang="ca">Obre la web</span><span lang="es">Abre la web</span> ↗</a>
         </div>
       </article>
-      <div class="soon"><b><span lang="ca">Més projectes, properament</span><span lang="es">Más proyectos, próximamente</span></b><span lang="ca">Estic acabant una campanya per a un celler amb la universitat.</span><span lang="es">Estoy acabando una campaña para una bodega con la universidad.</span></div>
+      <article class="pj">
+        <div class="vis v-nb" aria-hidden="true"><span class="km">42,195<small>km</small></span><span class="city">València</span></div>
+        <div class="txt">
+          <span class="meta">New Balance · <span lang="ca">Marató de València</span><span lang="es">Maratón de Valencia</span></span>
+          <h3><span lang="ca">Activació de marca</span><span lang="es">Activación de marca</span></h3>
+          <p><span lang="ca">Participació en l'activació de New Balance durant la Marató de València, treballant amb un equip internacional de diferents països europeus. Assessorament de producte especialitzat en running i contacte directe amb consumidors en un dels principals esdeveniments esportius de la marca.</span><span lang="es">Participación en la activación de New Balance durante el Maratón de Valencia, trabajando con un equipo internacional de distintos países europeos. Asesoramiento de producto especializado en running y contacto directo con consumidores en uno de los principales eventos deportivos de la marca.</span></p>
+          <div class="tags"><span lang="ca">Activació de marca</span><span lang="es">Activación de marca</span><span>Running</span><span lang="ca">Equip internacional</span><span lang="es">Equipo internacional</span><span lang="ca">Atenció al client</span><span lang="es">Atención al cliente</span></div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -289,7 +304,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="row"><b><span lang="ca">Anglès</span><span lang="es">Inglés</span></b><span>B1</span></div></div></div>
     </div>
     <div class="box" style="margin-top:16px"><h3><span lang="ca">Eines</span><span lang="es">Herramientas</span></h3>
-      <div><ul class="tools"><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><defs><linearGradient id="g-cv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00c4cc"/><stop offset="1" stop-color="#7d2ae8"/></linearGradient></defs><circle cx="24" cy="24" r="22" fill="url(#g-cv)"/><text x="24" y="32" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="24" fill="#fff">C</text></svg><span>Canva</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><defs><radialGradient id="g-ig" cx=".3" cy="1" r="1.2"><stop offset="0" stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></radialGradient></defs><rect x="2" y="2" width="44" height="44" rx="13" fill="url(#g-ig)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="31.5" cy="16.5" r="1.9" fill="#fff"/></svg><span>Instagram</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#0d0d0d"/><g transform="translate(-1.3 -1.3)" fill="none" stroke="#25f4ee" stroke-width="4.2" stroke-linecap="round"><path d="M27 10v19.5a6.5 6.5 0 1 1-6.5-6.5"/><path d="M27 10c1 5 4.5 8 9 8.5"/></g><g transform="translate(1.3 1.3)" fill="none" stroke="#fe2c55" stroke-width="4.2" stroke-linecap="round"><path d="M27 10v19.5a6.5 6.5 0 1 1-6.5-6.5"/><path d="M27 10c1 5 4.5 8 9 8.5"/></g><g fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"><path d="M27 10v19.5a6.5 6.5 0 1 1-6.5-6.5"/><path d="M27 10c1 5 4.5 8 9 8.5"/></g></svg><span>TikTok</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#185abd"/><text x="24" y="33" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="26" fill="#fff">W</text></svg><span>Word</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#107c41"/><text x="24" y="33" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="26" fill="#fff">X</text></svg><span>Excel</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#c43e1c"/><text x="24" y="33" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="26" fill="#fff">P</text></svg><span>PowerPoint</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M17 6h14l14 24H31z" fill="#f4b400"/><path d="M17 6L3 30l7 12 14-24z" fill="#0f9d58"/><path d="M10 42h28l7-12H17z" fill="#4285f4"/></svg><span>Google Drive</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M10 3h20l10 10v30a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="#4285f4"/><path d="M30 3v8a2 2 0 0 0 2 2h8z" fill="#fff" opacity=".45"/><path d="M14 24h20M14 30h20M14 36h13" stroke="#fff" stroke-width="2.6"/></svg><span>Google Docs</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M10 3h20l10 10v30a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="#0f9d58"/><path d="M30 3v8a2 2 0 0 0 2 2h8z" fill="#fff" opacity=".45"/><rect x="14" y="22" width="20" height="16" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M14 30h20M24 22v16" stroke="#fff" stroke-width="2.4"/></svg><span>Google Sheets</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><g stroke="#d97757" stroke-width="5" stroke-linecap="round"><line x1="24" y1="24" x2="43" y2="24"/><line x1="24" y1="24" x2="39.4" y2="35.2"/><line x1="24" y1="24" x2="29.9" y2="42.1"/><line x1="24" y1="24" x2="18.1" y2="42.1"/><line x1="24" y1="24" x2="8.6" y2="35.2"/><line x1="24" y1="24" x2="5" y2="24"/><line x1="24" y1="24" x2="8.6" y2="12.8"/><line x1="24" y1="24" x2="18.1" y2="5.9"/><line x1="24" y1="24" x2="29.9" y2="5.9"/><line x1="24" y1="24" x2="39.4" y2="12.8"/></g></svg><span>Claude</span></li><li><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0d0d0d"/><g fill="none" stroke="#fff" stroke-width="2.6"><ellipse cx="24" cy="17" rx="5.5" ry="9"/><ellipse cx="24" cy="17" rx="5.5" ry="9" transform="rotate(60 24 24)"/><ellipse cx="24" cy="17" rx="5.5" ry="9" transform="rotate(120 24 24)"/><ellipse cx="24" cy="17" rx="5.5" ry="9" transform="rotate(180 24 24)"/><ellipse cx="24" cy="17" rx="5.5" ry="9" transform="rotate(240 24 24)"/><ellipse cx="24" cy="17" rx="5.5" ry="9" transform="rotate(300 24 24)"/></g></svg><span>ChatGPT</span></li></ul></div></div>
+      <div><div class="tt"><div><b><span lang="ca">IA generativa</span><span lang="es">IA generativa</span></b><div class="chips"><span>Claude</span><span>ChatGPT</span><span>Gemini</span></div></div><div><b><span lang="ca">Desenvolupament assistit</span><span lang="es">Desarrollo asistido</span></b><div class="chips"><span>Claude Code</span><span>Codex</span></div></div><div><b><span lang="ca">Desenvolupament web</span><span lang="es">Desarrollo web</span></b><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><em lang="ca">amb suport d'IA</em><em lang="es">con apoyo de IA</em></div></div><div><b><span lang="ca">Publicació web</span><span lang="es">Publicación web</span></b><div class="chips"><span>GitHub Pages</span></div></div><div><b><span lang="ca">Disseny</span><span lang="es">Diseño</span></b><div class="chips"><span>Canva</span></div></div><div><b><span lang="ca">Anàlisi de dades</span><span lang="es">Análisis de datos</span></b><div class="chips"><span>Excel</span><span>Google Sheets</span></div></div></div></div></div>
   </div>
 </section>
 
@@ -318,7 +333,6 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <p><span lang="ca">Si tens una oportunitat de marketing, m'encantarà escoltar-te.</span><span lang="es">Si tienes una oportunidad de marketing, me encantará escucharte.</span></p>
     <div class="cgrid">
       <a class="cc" href="mailto:miquelterreubalaguer@gmail.com"><small>Email</small><b>miquelterreubalaguer@gmail.com</b></a>
-      <a class="cc" href="tel:+34655409671"><small><span lang="ca">Telèfon</span><span lang="es">Teléfono</span></small><b>+34 655 40 96 71</b></a>
       <a class="cc" href="https://www.linkedin.com/in/miquelterreu/" target="_blank" rel="noopener"><small>LinkedIn</small><b>/in/miquelterreu ↗</b></a>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><a class="copy" style="margin:0;display:inline-flex;align-items:center;text-decoration:none" lang="ca" href="cv-miquel-terreu-ca.pdf" data-cv download target="_blank" rel="noopener">Descarrega el CV ↓</a><a class="copy" style="margin:0;display:inline-flex;align-items:center;text-decoration:none" lang="es" href="cv-miquel-terreu-es.pdf" data-cv download target="_blank" rel="noopener">Descarga el CV ↓</a><button class="copy" style="margin:0" id="copy"><span lang="ca">Copia l'email</span><span lang="es">Copia el email</span></button></div>
