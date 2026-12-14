@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Miquel Terreu · Marketing</title>
-<meta name="description" content="Estudiant de marketing a Barcelona. Experiència, projectes i CV.">
+<meta name="description" content="Estudiant de màrqueting a Barcelona. Experiència, projectes i CV.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Miquel Terreu · Marketing">
-<meta property="og:description" content="Estudiant de marketing a Barcelona. Experiència, projectes i CV.">
+<meta property="og:description" content="Estudiant de màrqueting a Barcelona. Experiència, projectes i CV.">
 <meta property="og:url" content="https://miquelterreu.github.io/portfolio/">
 <meta property="og:image" content="https://miquelterreu.github.io/portfolio/miquel.jpg">
 <meta name="claude:search" content="A personal marketing portfolio in Catalan and Spanish, laid out like a campaign brief: name and role, work history, a drinks-brand project for festivals, skills, tools, education, what he is looking for, FAQs and contact. White, black and signal red with big grotesque type. Also known as a CV website or online résumé.">
@@ -32,14 +32,18 @@ button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 html[data-l=ca] [lang=es],html[data-l=es] [lang=ca]{display:none!important}
 .in{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
-mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+mark{background:var(--hl);color:#fff;padding:.02em .18em;border-radius:.12em;line-height:1.5;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 /* top bar */
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px}
 .logo{font:800 20px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;text-decoration:none}
 .logo i{font-style:normal;color:var(--blue)}
 .nav{display:flex;gap:6px;align-items:center}
+.links{display:flex;gap:6px;align-items:center}
+.burger{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:99px;background:transparent;color:var(--ink);font-weight:800;font-size:15px}
+.burger svg{display:block}
 .nav a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 12px;border-radius:99px}
 .nav a:hover{background:var(--card)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .lang{display:flex;border:2px solid var(--ink);border-radius:99px;padding:3px}
 .lang button{min-height:38px;min-width:48px;border:0;border-radius:99px;background:transparent;color:var(--ink);font-weight:800;font-size:15px}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
@@ -52,6 +56,7 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .hero h1 .b{color:var(--blue)}
 .role{font-size:clamp(20px,2.3vw,28px);line-height:1.35;font-weight:500;margin:24px 0 0;max-width:30ch}
 .role b{font-weight:800}
+.role mark{white-space:nowrap}
 .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:99px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);transition:transform .15s}
 .btn.alt{background:transparent;color:var(--ink)}
@@ -111,8 +116,8 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .v-nb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .v-nb .badge{position:absolute;left:16px;bottom:16px;background:#e3170a;color:#fff;font:800 15px/1 "Bricolage Grotesque",sans-serif;padding:9px 13px;border-radius:99px}
 .pj .gal{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:6px;background:var(--ink)}
-.pj .gal img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 35%;border-radius:10px}
-.pj .gal img.wide{grid-column:1/-1;aspect-ratio:auto;height:auto}
+.pj .gal img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 40%;border-radius:10px}
+.pj .gal img.wide{grid-column:1/-1;aspect-ratio:1400/633;height:auto}
 /* experience */
 .xp{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .xp>li{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
@@ -121,7 +126,6 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .xp .what{display:block;font-weight:700;margin-top:8px}
 .xp .where{color:var(--mut);font-size:15px}
 .xp ul{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--mut)}
-.now{display:inline-block;background:#e3170a;color:#fff;font-weight:800;font-size:13px;padding:4px 10px;border-radius:99px;margin-bottom:8px}
 /* skills */
 .sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .box{border:2px solid var(--line);border-radius:22px;background:var(--card);padding:24px;display:grid;gap:14px;align-content:start}
@@ -171,27 +175,30 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .copy{margin-top:16px;min-height:46px;border:2px solid #fff;background:transparent;color:#fff;border-radius:99px;padding:0 18px;font-weight:800;font-size:15px}
 footer{background:var(--ink);color:var(--paper);font-size:14px;padding-block:22px}
 footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}.hero,.about,.next,.pj{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}.photo{width:min(80%,340px)}.nav a{display:none}.xp>li{grid-template-columns:minmax(0,1fr);gap:10px}.pj .vis{min-height:260px}}
-@media(max-width:640px){.tt>div{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools li{padding:8px;gap:8px;font-size:15px}.tools svg{width:32px;height:32px}body{font-size:16px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.sk,.side,.cgrid{grid-template-columns:minmax(0,1fr)}.tick div{font-size:22px}.pj dl div{grid-template-columns:minmax(0,1fr);gap:2px}.label{left:-6px}.sticker{right:-6px}}
+@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}.hero,.about,.next,.pj{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}.photo{width:min(80%,340px)}.burger{display:inline-flex}.links{display:none;position:absolute;z-index:20;top:calc(100% - 6px);left:max(5vw,16px);right:max(5vw,16px);flex-direction:column;align-items:stretch;gap:2px;background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:8px;box-shadow:0 18px 40px -18px rgb(0 0 0/.5)}.links.open{display:flex}.links a{padding:14px 16px;font-size:17px}.xp>li{grid-template-columns:minmax(0,1fr);gap:10px}.pj .vis{min-height:260px}}
+@media(max-width:640px){.logo{font-size:18px}.lang button{min-width:42px}.burger .bl{display:none}.burger{padding:0 11px}.tt>div{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools li{padding:8px;gap:8px;font-size:15px}.tools svg{width:32px;height:32px}body{font-size:16px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.sk,.side,.cgrid{grid-template-columns:minmax(0,1fr)}.tick div{font-size:22px}.pj dl div{grid-template-columns:minmax(0,1fr);gap:2px}.label{left:-6px}.sticker{right:-6px}}
 @media(prefers-reduced-motion:reduce){.tick div{animation:none}html{scroll-behavior:auto}.btn,.cc,.faq summary::after{transition:none}}
 </style>
 </head>
 <body>
 <div class="in top">
   <a class="logo" href="#top">Miquel<i>.</i>Terreu</a>
-  <div class="nav">
+  <nav class="nav" aria-label="Principal">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="bl"><span lang="ca">Menú</span><span lang="es">Menú</span></span><span class="sr" lang="ca">Obre el menú</span><span class="sr" lang="es">Abre el menú</span></button>
+    <div class="links" id="menu">
     <a href="#experiencia"><span lang="ca">Experiència</span><span lang="es">Experiencia</span></a>
     <a href="#projectes"><span lang="ca">Projectes</span><span lang="es">Proyectos</span></a>
     <a href="#contacte"><span lang="ca">Contacte</span><span lang="es">Contacto</span></a>
+    </div>
     <div class="lang" role="group" aria-label="Idioma"><button data-l="ca" aria-pressed="true">CA</button><button data-l="es" aria-pressed="false">ES</button></div>
-  </div>
+  </nav>
 </div>
 
 <header class="in" id="top">
   <div class="hero">
     <div>
       <h1><span>Miquel</span><span class="b">Terreu</span></h1>
-      <p class="role"><span lang="ca">Estudiant de <b>marketing</b> a Barcelona. Entenc el client des de la botiga i <mark>estudio marketing</mark> a la universitat.</span><span lang="es">Estudiante de <b>marketing</b> en Barcelona. Entiendo al cliente desde la tienda y <mark>estudio marketing</mark> en la universidad.</span></p>
+      <p class="role"><span lang="ca">Estudiant de <b>màrqueting</b> a Barcelona. Entenc el client des de la botiga i <mark>el màrqueting</mark> des de la universitat.</span><span lang="es">Estudiante de <b>marketing</b> en Barcelona. Entiendo al cliente desde la tienda y <mark>el marketing</mark> desde la universidad.</span></p>
       <div class="ctas">
         <a class="btn" href="#projectes"><span lang="ca">Mira els projectes</span><span lang="es">Mira los proyectos</span> →</a>
         <a class="btn alt" lang="ca" href="cv-miquel-terreu-ca.pdf" data-cv download target="_blank" rel="noopener">Descarrega el CV ↓</a><a class="btn alt" lang="es" href="cv-miquel-terreu-es.pdf" data-cv download target="_blank" rel="noopener">Descarga el CV ↓</a>
@@ -200,13 +207,13 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="photo">
       <img src="miquel.jpg" alt="Miquel Terreu" width="800" height="800">
       <span class="sticker">Barcelona</span>
-      <div class="label"><span lang="ca">Grau en Marketing</span><span lang="es">Grado en Marketing</span><small>EUM · UdG</small></div>
+      <div class="label"><span lang="ca">Grau en Màrqueting</span><span lang="es">Grado en Marketing</span><small>EUM · UdG</small></div>
     </div>
   </div>
   <div class="nums">
     <div><b>4</b><span lang="ca">empreses on he treballat</span><span lang="es">empresas donde he trabajado</span></div>
     <div><b>2023</b><span lang="ca">treballant des de</span><span lang="es">trabajando desde</span></div>
-    <div><b>2</b><span lang="ca">pràctiques de marketing</span><span lang="es">prácticas de marketing</span></div>
+    <div><b>2</b><span lang="ca">pràctiques de màrqueting</span><span lang="es">prácticas de marketing</span></div>
     <div><b>1</b><span lang="ca">Erasmus+ a Atenes</span><span lang="es">Erasmus+ en Atenas</span></div>
   </div>
 </header>
@@ -218,10 +225,10 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div>
       <span class="kick"><b>01</b><span lang="ca">Sobre mi</span><span lang="es">Sobre mí</span></span>
       <h2 style="font-size:clamp(46px,7vw,96px);margin-bottom:24px"><span lang="ca">Qui hi ha darrere</span><span lang="es">Quién hay detrás</span></h2>
-      <p class="big"><span lang="ca">Soc el Miquel, estudiant de marketing a Barcelona. M'interessa entendre <mark>per què la gent tria una marca</mark> i no una altra.</span><span lang="es">Soy Miquel, estudiante de marketing en Barcelona. Me interesa entender <mark>por qué la gente elige una marca</mark> y no otra.</span></p>
+      <p class="big"><span lang="ca">Soc el Miquel, estudiant de màrqueting a Barcelona. M'interessa entendre <mark>per què la gent tria una marca</mark> i no una altra.</span><span lang="es">Soy Miquel, estudiante de marketing en Barcelona. Me interesa entender <mark>por qué la gente elige una marca</mark> y no otra.</span></p>
     </div>
     <div class="story">
-      <p><span lang="ca">Vaig començar amb un cicle de comerç a La Salle Barceloneta. Després vaig fer el superior de Marketing i Publicitat, unes pràctiques d'Erasmus+ a Atenes i unes altres de comunicació a TOUR21. Ara estudio el grau a l'EUM mentre treballo a New Balance.</span><span lang="es">Empecé con un ciclo de comercio en La Salle Barceloneta. Después hice el superior de Marketing y Publicidad, unas prácticas de Erasmus+ en Atenas y otras de comunicación en TOUR21. Ahora estudio el grado en la EUM mientras trabajo en New Balance.</span></p>
+      <p><span lang="ca">Vaig començar amb el CFGM d'Activitats Comercials a La Salle Barceloneta. Després vaig fer el CFGS de Màrqueting i Publicitat, unes pràctiques d'Erasmus+ a Atenes i unes altres de comunicació a TOUR21. Ara estudio el grau a l'EUM mentre treballo a New Balance.</span><span lang="es">Empecé con el CFGM de Actividades Comerciales en La Salle Barceloneta. Después hice el CFGS de Marketing y Publicidad, unas prácticas de Erasmus+ en Atenas y otras de comunicación en TOUR21. Ahora estudio el grado en la EUM mientras trabajo en New Balance.</span></p>
       <p><span lang="ca">Treballar de cara al públic m'ha ensenyat a escoltar abans de vendre i a entendre què busca cada persona. Soc proper i m'agrada treballar en equip.</span><span lang="es">Trabajar de cara al público me ha enseñado a escuchar antes de vender y a entender qué busca cada persona. Soy cercano y me gusta trabajar en equipo.</span></p>
       <ul class="facts">
         <li><b><span lang="ca">Ara</span><span lang="es">Ahora</span></b><span>New Balance · EUM</span></li>
@@ -236,20 +243,20 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="in">
     <div class="head">
       <div><span class="kick"><b>02</b><span lang="ca">Experiència</span><span lang="es">Experiencia</span></span><h2><span lang="ca">On he treballat</span><span lang="es">Dónde he trabajado</span></h2></div>
-      <p><span lang="ca">Des del 2023: botiga, ecommerce, xarxes i relacions públiques. Cada lloc m'ha ensenyat una part del marketing.</span><span lang="es">Desde 2023: tienda, ecommerce, redes y relaciones públicas. Cada sitio me ha enseñado una parte del marketing.</span></p>
+      <p><span lang="ca">Des del 2023: botiga, comerç electrònic, xarxes i relacions públiques. Cada lloc m'ha ensenyat una part del màrqueting.</span><span lang="es">Desde 2023: tienda, e-commerce, redes y relaciones públicas. Cada sitio me ha enseñado una parte del marketing.</span></p>
     </div>
     <ol class="xp">
       <li><span class="when"><span lang="ca">abr. 2025 – ara</span><span lang="es">abr. 2025 – hoy</span></span>
-        <div><span class="now"><span lang="ca">Ara</span><span lang="es">Ahora</span></span><h3>New Balance</h3><span class="what">Sales Associate</span><span class="where">Barcelona</span></div>
-        <ul><li lang="ca">Assessorament personalitzat i atenció al client.</li><li lang="es">Asesoramiento personalizado y atención al cliente.</li><li lang="ca">Suport en vendes i gestió de producte.</li><li lang="es">Apoyo en ventas y gestión de producto.</li><li lang="ca">Estand de New Balance a la Marató de València, amb un equip de tota Europa: activació de marca i atenció al públic.</li><li lang="es">Stand de New Balance en el Maratón de Valencia, con un equipo de toda Europa: activación de marca y atención al público.</li></ul></li>
+        <div><h3>New Balance</h3><span class="what">Sales Associate</span><span class="where">Barcelona</span></div>
+        <ul><li lang="ca">Assessorament personalitzat i atenció al client.</li><li lang="es">Asesoramiento personalizado y atención al cliente.</li><li lang="ca">Suport en vendes i gestió de producte.</li><li lang="es">Apoyo en ventas y gestión de producto.</li><li lang="ca">Activació de marca a la Marató de València (vegeu Projectes).</li><li lang="es">Activación de marca en el Maratón de Valencia (ver Proyectos).</li></ul></li>
       <li><span class="when"><span lang="ca">oct. 2024 – març 2025</span><span lang="es">oct. 2024 – mar. 2025</span></span>
-        <div><h3>TOUR21</h3><span class="what"><span lang="ca">Marketing i Comunicació (pràctiques)</span><span lang="es">Marketing y Comunicación (prácticas)</span></span><span class="where">Barcelona</span></div>
+        <div><h3>TOUR21</h3><span class="what"><span lang="ca">Màrqueting i Comunicació (pràctiques)</span><span lang="es">Marketing y Comunicación (prácticas)</span></span><span class="where">Barcelona</span></div>
         <ul><li lang="ca">Gestió de xarxes socials i contingut digital.</li><li lang="es">Gestión de redes sociales y contenido digital.</li><li lang="ca">Relacions públiques i col·laboracions.</li><li lang="es">Relaciones públicas y colaboraciones.</li><li lang="ca">Campanyes promocionals i seguiment de resultats.</li><li lang="es">Campañas promocionales y seguimiento de resultados.</li></ul></li>
       <li><span class="when"><span lang="ca">oct. 2023 – oct. 2024</span><span lang="es">oct. 2023 – oct. 2024</span></span>
         <div><h3>24Segons</h3><span class="what">Sales Assistant</span><span class="where">Barcelona</span></div>
-        <ul><li lang="ca">Atenció al client i ecommerce.</li><li lang="es">Atención al cliente y ecommerce.</li><li lang="ca">Gestió de comandes web i SEO.</li><li lang="es">Gestión de pedidos web y SEO.</li><li lang="ca">Suport logístic i visual merchandising.</li><li lang="es">Apoyo logístico y visual merchandising.</li></ul></li>
+        <ul><li lang="ca">Atenció al client i comerç electrònic.</li><li lang="es">Atención al cliente y e-commerce.</li><li lang="ca">Gestió de comandes web i SEO.</li><li lang="es">Gestión de pedidos web y SEO.</li><li lang="ca">Suport logístic i visual merchandising.</li><li lang="es">Apoyo logístico y visual merchandising.</li></ul></li>
       <li><span class="when"><span lang="ca">maig – juny 2023</span><span lang="es">mayo – junio 2023</span></span>
-        <div><h3>Kikas Project</h3><span class="what"><span lang="ca">Marketing (pràctiques Erasmus+)</span><span lang="es">Marketing (prácticas Erasmus+)</span></span><span class="where"><span lang="ca">Atenes, Grècia</span><span lang="es">Atenas, Grecia</span></span></div>
+        <div><h3>Kikas Project</h3><span class="what"><span lang="ca">Màrqueting (pràctiques Erasmus+)</span><span lang="es">Marketing (prácticas Erasmus+)</span></span><span class="where"><span lang="ca">Atenes, Grècia</span><span lang="es">Atenas, Grecia</span></span></div>
         <ul><li lang="ca">Actualització del catàleg de productes de la botiga online.</li><li lang="es">Actualización del catálogo de productos de la tienda online.</li><li lang="ca">Gestió de xarxes socials i creació de contingut.</li><li lang="es">Gestión de redes sociales y creación de contenido.</li><li lang="ca">Campanyes de publicitat a xarxes socials.</li><li lang="es">Campañas de publicidad en redes sociales.</li><li lang="ca">Millora de les descripcions i imatges de producte.</li><li lang="es">Mejora de las descripciones e imágenes de producto.</li></ul></li>
     </ol>
   </div>
@@ -259,18 +266,18 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="in">
     <div class="head">
       <div><span class="kick"><b>03</b><span lang="ca">Projectes</span><span lang="es">Proyectos</span></span><h2><span lang="ca">El que he fet</span><span lang="es">Lo que he hecho</span></h2></div>
-      <p><span lang="ca">Projectes que es poden obrir i provar: el repte, què vaig fer i què en va sortir.</span><span lang="es">Proyectos que se pueden abrir y probar: el reto, qué hice y qué salió.</span></p>
+      <p><span lang="ca">Projectes que es poden obrir i provar: el repte, què vaig fer i què en va sortir.</span><span lang="es">Proyectos que se pueden abrir y probar: el reto, qué hice y el resultado.</span></p>
     </div>
     <div class="projs">
       <article class="pj">
-        <div class="vis v-partelo"><span class="wm" aria-hidden="true">PÁRTE<i>LO</i></span><img src="partelo-pack.png" alt="Pack de 4 ampolles PÁRTELO de llimona" width="350" height="525"></div>
+        <div class="vis v-partelo"><span class="wm" aria-hidden="true">PÁRTE<i>LO</i></span><img src="partelo-pack.png" alt="Pack de 4 ampolles PÁRTELO de llimona" data-alt-ca="Pack de 4 ampolles PÁRTELO de llimona" data-alt-es="Pack de 4 botellas PÁRTELO de limón" width="350" height="525"></div>
         <div class="txt">
           <span class="meta"><span lang="ca">Projecte universitari · EUM · 2026</span><span lang="es">Proyecto universitario · EUM · 2026</span></span>
           <h3>PÁRTELO</h3>
           <p><span lang="ca">Una marca de beguda pensada per a festivals, de la idea fins a l'estand.</span><span lang="es">Una marca de bebida pensada para festivales, de la idea hasta el stand.</span></p>
           <dl>
             <div><dt><span lang="ca">El repte</span><span lang="es">El reto</span></dt><dd><span lang="ca">Trobar una oportunitat al mercat de begudes per al públic jove espanyol i convertir-la en un producte.</span><span lang="es">Encontrar una oportunidad en el mercado de bebidas para el público joven español y convertirla en un producto.</span></dd></div>
-            <div><dt><span lang="ca">Què vaig fer</span><span lang="es">Qué hice</span></dt><dd><span lang="ca">Investigació de mercat, concepte, naming, gamma, packaging i preus, i una acció de comunicació per a festival.</span><span lang="es">Investigación de mercado, concepto, naming, gama, packaging y precios, y una acción de comunicación para festival.</span></dd></div>
+            <div><dt><span lang="ca">Què vaig fer</span><span lang="es">Qué hice</span></dt><dd><span lang="ca">Investigació de mercat, concepte, naming, gamma, packaging i preus, i una acció de comunicació per a un festival.</span><span lang="es">Investigación de mercado, concepto, naming, gama, packaging y precios, y una acción de comunicación para un festival.</span></dd></div>
             <div><dt><span lang="ca">El resultat</span><span lang="es">El resultado</span></dt><dd><span lang="ca">Una web de presentació i un joc per a l'estand, «El corte perfecto», que es pot jugar al mòbil.</span><span lang="es">Una web de presentación y un juego para el stand, «El corte perfecto», que se puede jugar en el móvil.</span></dd></div>
           </dl>
           <div class="tags"><span>Branding</span><span lang="ca">Investigació de mercat</span><span lang="es">Investigación de mercado</span><span>Packaging</span><span>Pricing</span><span lang="ca">Activació</span><span lang="es">Activación</span></div>
@@ -278,18 +285,18 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
       </article>
       <article class="pj">
-        <div class="vis v-nb"><img src="nb-equip.jpg" alt="Equip de New Balance a l'estand de la Marató de València" width="1050" height="1400" loading="lazy"><span class="badge">42,195 km · València</span></div>
+        <div class="vis v-nb"><img src="nb-equip.jpg" alt="Equip de New Balance a l'estand de la Marató de València" data-alt-ca="Equip de New Balance a l'estand de la Marató de València" data-alt-es="Equipo de New Balance en el stand del Maratón de Valencia" width="1050" height="1400" loading="lazy"><span class="badge">42,195 km · València</span></div>
         <div class="txt">
           <span class="meta">New Balance · <span lang="ca">Marató de València</span><span lang="es">Maratón de Valencia</span></span>
           <h3><span lang="ca">Activació de marca</span><span lang="es">Activación de marca</span></h3>
-          <p><span lang="ca">Participació en l'activació de New Balance durant la Marató de València, treballant amb un equip internacional de diferents països europeus. Assessorament de producte especialitzat en running i contacte directe amb consumidors en un dels principals esdeveniments esportius de la marca.</span><span lang="es">Participación en la activación de New Balance durante el Maratón de Valencia, trabajando con un equipo internacional de distintos países europeos. Asesoramiento de producto especializado en running y contacto directo con consumidores en uno de los principales eventos deportivos de la marca.</span></p>
+          <p><span lang="ca">Participació en l'activació de New Balance durant la Marató de València, amb un equip internacional de diferents països europeus. Assessorament de producte especialitzat en running i contacte directe amb consumidors en un dels principals esdeveniments esportius de la marca.</span><span lang="es">Participación en la activación de New Balance durante el Maratón de Valencia, con un equipo internacional de distintos países europeos. Asesoramiento de producto especializado en running y contacto directo con consumidores en uno de los principales eventos deportivos de la marca.</span></p>
           <div class="tags"><span lang="ca">Activació de marca</span><span lang="es">Activación de marca</span><span>Running</span><span lang="ca">Equip internacional</span><span lang="es">Equipo internacional</span><span lang="ca">Atenció al client</span><span lang="es">Atención al cliente</span></div>
         </div>
         <div class="gal">
-          <img src="nb-entrada.jpg" alt="Entrada de l'estand de New Balance" width="1050" height="1400" loading="lazy">
-          <img src="nb-estand.jpg" alt="Estand de New Balance amb les sabatilles de running" width="1050" height="1400" loading="lazy">
-          <img src="nb-expo.jpg" alt="Entrada a l'Expo 42K de la Marató de València" width="1050" height="1400" loading="lazy">
-          <img class="wide" src="nb-equip-gran.jpg" alt="Tot l'equip de New Balance de la Marató de València" width="1400" height="634" loading="lazy">
+          <img src="nb-entrada.jpg" alt="Entrada de l'estand de New Balance" data-alt-ca="Entrada de l'estand de New Balance" data-alt-es="Entrada del stand de New Balance" width="1050" height="1400" loading="lazy">
+          <img src="nb-estand.jpg" alt="Estand de New Balance amb les sabatilles de running" data-alt-ca="Estand de New Balance amb les sabatilles de running" data-alt-es="Stand de New Balance con las zapatillas de running" width="1050" height="1400" loading="lazy">
+          <img src="nb-expo.jpg" alt="Entrada a l'Expo 42K de la Marató de València" data-alt-ca="Entrada a l'Expo 42K de la Marató de València" data-alt-es="Entrada a la Expo 42K del Maratón de Valencia" width="1050" height="1400" loading="lazy">
+          <img class="wide" src="nb-equip-gran.jpg" alt="Tot l'equip de New Balance de la Marató de València" data-alt-ca="Tot l'equip de New Balance de la Marató de València" data-alt-es="Todo el equipo de New Balance del Maratón de Valencia" width="1400" height="633" loading="lazy">
         </div>
       </article>
       <article class="pj">
@@ -302,7 +309,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             <div><dt><span lang="ca">El problema</span><span lang="es">El problema</span></dt><dd><span lang="ca">A l'assignatura de xinès no teníem àudios ni cap manera de practicar els caràcters i la pronunciació fora de classe.</span><span lang="es">En la asignatura de chino no teníamos audios ni forma de practicar los caracteres y la pronunciación fuera de clase.</span></dd></div>
             <div><dt><span lang="ca">La solució</span><span lang="es">La solución</span></dt><dd><span lang="ca">Una web amb diccionari, flashcards, dictats, diàlegs amb àudio, apunts de gramàtica i models d'examen dels temes 1 a 6.</span><span lang="es">Una web con diccionario, flashcards, dictados, diálogos con audio, apuntes de gramática y modelos de examen de los temas 1 a 6.</span></dd></div>
             <div><dt><span lang="ca">IA utilitzades</span><span lang="es">IA utilizadas</span></dt><dd><span lang="ca">Claude, ChatGPT i Gemini per crear la web i el contingut, i VoiceStudio per a les veus.</span><span lang="es">Claude, ChatGPT y Gemini para crear la web y el contenido, y VoiceStudio para las voces.</span></dd></div>
-            <div><dt><span lang="ca">El resultat</span><span lang="es">El resultado</span></dt><dd><span lang="ca">La faig servir per preparar els exàmens, i també la fan servir companys de classe.</span><span lang="es">La uso para preparar los exámenes, y también la usan compañeros de clase.</span></dd></div>
+            <div><dt><span lang="ca">El resultat</span><span lang="es">El resultado</span></dt><dd><span lang="ca">La faig servir per preparar els exàmens i també la fan servir companys de classe.</span><span lang="es">La uso para preparar los exámenes y también la usan compañeros de clase.</span></dd></div>
           </dl>
           <div class="tags"><span>EdTech</span><span lang="ca">Desenvolupament web</span><span lang="es">Desarrollo web</span><span lang="ca">IA aplicada</span><span lang="es">IA aplicada</span><span lang="ca">Producte</span><span lang="es">Producto</span></div>
           <a class="btn" href="https://miquelterreu.github.io/CHINO/" target="_blank" rel="noopener"><span lang="ca">Obre la plataforma</span><span lang="es">Abre la plataforma</span> ↗</a>
@@ -316,21 +323,21 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="in">
     <div class="head">
       <div><span class="kick"><b>04</b><span lang="ca">Habilitats</span><span lang="es">Habilidades</span></span><h2><span lang="ca">El que sé fer</span><span lang="es">Lo que sé hacer</span></h2></div>
-      <p><span lang="ca">Tres àrees on ja he treballat: a la feina i a la universitat.</span><span lang="es">Tres áreas donde ya he trabajado: en el trabajo y en la universidad.</span></p>
+      <p><span lang="ca">Tres àrees que ja he treballat, a la feina i a la universitat.</span><span lang="es">Tres áreas que ya he trabajado, en el trabajo y en la universidad.</span></p>
     </div>
     <div class="sk">
       <div class="box"><h3><span lang="ca">Marca i producte</span><span lang="es">Marca y producto</span></h3><p><span lang="ca">Del client a la idea: investigar, trobar l'oportunitat i donar-li forma de marca.</span><span lang="es">Del cliente a la idea: investigar, encontrar la oportunidad y darle forma de marca.</span></p>
         <div class="chips"><span>Branding</span><span lang="ca">Investigació de mercat</span><span lang="es">Investigación de mercado</span><span lang="ca">Desenvolupament de producte</span><span lang="es">Desarrollo de producto</span><span>Naming</span></div></div>
       <div class="box"><h3>Digital</h3><p><span lang="ca">Contingut, xarxes i botiga online, amb resultats que es poden mesurar.</span><span lang="es">Contenido, redes y tienda online, con resultados que se pueden medir.</span></p>
-        <div class="chips"><span lang="ca">Xarxes socials</span><span lang="es">Redes sociales</span><span lang="ca">Contingut digital</span><span lang="es">Contenido digital</span><span>Ecommerce</span><span lang="ca">SEO bàsic</span><span lang="es">SEO básico</span></div></div>
+        <div class="chips"><span lang="ca">Xarxes socials</span><span lang="es">Redes sociales</span><span lang="ca">Contingut digital</span><span lang="es">Contenido digital</span><span lang="ca">Comerç electrònic</span><span lang="es">E-commerce</span><span lang="ca">SEO bàsic</span><span lang="es">SEO básico</span></div></div>
       <div class="box"><h3><span lang="ca">Client i retail</span><span lang="es">Cliente y retail</span></h3><p><span lang="ca">Sé com viu una marca davant del client, perquè hi parlo cada dia.</span><span lang="es">Sé cómo vive una marca delante del cliente, porque hablo con él cada día.</span></p>
         <div class="chips"><span lang="ca">Experiència de client</span><span lang="es">Experiencia de cliente</span><span>Retail</span><span>Visual merchandising</span><span lang="ca">Relacions públiques</span><span lang="es">Relaciones públicas</span></div></div>
     </div>
     <div class="side">
       <div class="box"><h3><span lang="ca">Formació</span><span lang="es">Formación</span></h3>
-        <div><div class="row"><b><span lang="ca">Grau en Marketing</span><span lang="es">Grado en Marketing</span></b><span><span lang="ca">EUM (UdG) · cursant</span><span lang="es">EUM (UdG) · cursando</span></span></div>
-        <div class="row"><b><span lang="ca">TS Marketing i Publicitat</span><span lang="es">TS Marketing y Publicidad</span></b><span>Institut dels Aliments de Barcelona</span></div>
-        <div class="row"><b><span lang="ca">CFGM Activitats Comercials</span><span lang="es">CFGM Actividades Comerciales</span></b><span>La Salle Barceloneta</span></div></div></div>
+        <div><div class="row"><b><span lang="ca">Grau en Màrqueting</span><span lang="es">Grado en Marketing</span></b><span><span lang="ca">EUM (UdG) · cursant</span><span lang="es">EUM (UdG) · cursando</span></span></div>
+        <div class="row"><b><span lang="ca">CFGS de Màrqueting i Publicitat</span><span lang="es">CFGS de Marketing y Publicidad</span></b><span>Institut dels Aliments de Barcelona</span></div>
+        <div class="row"><b><span lang="ca">CFGM d'Activitats Comercials</span><span lang="es">CFGM de Actividades Comerciales</span></b><span>La Salle Barceloneta</span></div></div></div>
       <div class="box"><h3><span lang="ca">Idiomes</span><span lang="es">Idiomas</span></h3>
         <div><div class="row"><b><span lang="ca">Català</span><span lang="es">Catalán</span></b><span><span lang="ca">Natiu</span><span lang="es">Nativo</span></span></div>
         <div class="row"><b><span lang="ca">Castellà</span><span lang="es">Castellano</span></b><span><span lang="ca">Natiu</span><span lang="es">Nativo</span></span></div>
@@ -346,7 +353,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div>
       <span class="kick"><b>05</b><span lang="ca">El següent pas</span><span lang="es">El siguiente paso</span></span>
       <h2 style="font-size:clamp(46px,7vw,96px);margin-bottom:24px"><span lang="ca">Què busco</span><span lang="es">Qué busco</span></h2>
-      <p class="big"><span lang="ca">Entrar a l'<mark>equip de marketing</mark> d'una marca o d'una agència. Vinc del terreny i sé què li passa al client. Ara vull aprendre com es construeix una marca des de dins.</span><span lang="es">Entrar en el <mark>equipo de marketing</mark> de una marca o de una agencia. Vengo del terreno y sé lo que le pasa al cliente. Ahora quiero aprender cómo se construye una marca desde dentro.</span></p>
+      <p class="big"><span lang="ca">Entrar a l'<mark>equip de màrqueting</mark> d'una marca o d'una agència. Vinc del terreny i sé què li passa al client. Ara vull aprendre com es construeix una marca des de dins.</span><span lang="es">Entrar en el <mark>equipo de marketing</mark> de una marca o de una agencia. Vengo del terreno y sé lo que le pasa al cliente. Ahora quiero aprender cómo se construye una marca desde dentro.</span></p>
     </div>
     <div>
       <p style="margin:0 0 14px;font-weight:700"><span lang="ca">Encara no he triat especialitat. M'agradaria provar:</span><span lang="es">Todavía no he elegido especialidad. Me gustaría probar:</span></p>
@@ -354,7 +361,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <li><b>1</b><span lang="ca">Marca i campanyes</span><span lang="es">Marca y campañas</span></li>
         <li><b>2</b><span lang="ca">Contingut i xarxes socials</span><span lang="es">Contenido y redes sociales</span></li>
         <li><b>3</b><span lang="ca">Producte i investigació de mercat</span><span lang="es">Producto e investigación de mercado</span></li>
-        <li><b>4</b><span lang="ca">Retail i ecommerce</span><span lang="es">Retail y ecommerce</span></li>
+        <li><b>4</b><span lang="ca">Retail i comerç electrònic</span><span lang="es">Retail y e-commerce</span></li>
       </ol>
     </div>
   </div>
@@ -363,7 +370,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="sec go" id="contacte">
   <div class="in">
     <h2><span lang="ca">Parlem?</span><span lang="es">¿Hablamos?</span></h2>
-    <p><span lang="ca">Si tens una oportunitat de marketing, m'encantarà escoltar-te.</span><span lang="es">Si tienes una oportunidad de marketing, me encantará escucharte.</span></p>
+    <p><span lang="ca">Si tens una oportunitat de màrqueting, m'encantarà escoltar-te.</span><span lang="es">Si tienes una oportunidad de marketing, me encantará escucharte.</span></p>
     <div class="cgrid">
       <a class="cc" href="mailto:miquelterreubalaguer@gmail.com"><small>Email</small><b>miquelterreubalaguer@gmail.com</b></a>
       <a class="cc" href="https://www.linkedin.com/in/miquelterreu/" target="_blank" rel="noopener"><small>LinkedIn</small><b>/in/miquelterreu ↗</b></a>
@@ -378,7 +385,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 const $=id=>document.getElementById(id);
 const T=["New Balance","TOUR21","24Segons","Kikas Project","EUM","PÁRTELO","Barcelona","Atenes"];
 const one=T.map(t=>`<span>${t}</span><i>✦</i>`).join("");$("tick").innerHTML=one+one+one+one;
-function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));try{localStorage.setItem("mt-mkt-l",l)}catch(e){}}
+function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));document.querySelectorAll("img[data-alt-ca]").forEach(i=>i.alt=i.dataset["alt"+(l==="es"?"Es":"Ca")]);try{localStorage.setItem("mt-mkt-l",l)}catch(e){}}
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setL(b.dataset.l)));
 let l0=location.hash==="#es"?"es":location.hash==="#ca"?"ca":null;try{l0=l0||localStorage.getItem("mt-mkt-l")}catch(e){}
 setL(l0==="es"?"es":"ca");
@@ -387,6 +394,12 @@ let dlP=null;try{dlP=window.claude&&window.claude.use?window.claude.use("downloa
 document.querySelectorAll("a[data-cv]").forEach(a=>a.addEventListener("click",async e=>{
  const dl=dlP?await Promise.race([dlP,new Promise(r=>setTimeout(()=>r(null),400))]).catch(()=>null):null;if(!dl)return;
  e.preventDefault();try{const b=await (await fetch(a.getAttribute("href"))).blob();await dl.save({filename:a.lang==="es"?"CV Miquel Terreu (castellano).pdf":"CV Miquel Terreu (català).pdf",data:b})}catch(err){if(!err||err.name!=="AbortError")window.open(a.href,"_blank","noopener")}}));
+const bu=document.querySelector(".burger"),mn=$("menu");
+function menu(o){mn.classList.toggle("open",o);bu.setAttribute("aria-expanded",o)}
+bu.addEventListener("click",()=>menu(bu.getAttribute("aria-expanded")!=="true"));
+mn.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>menu(false)));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&bu.getAttribute("aria-expanded")==="true"){menu(false);bu.focus()}});
+document.addEventListener("click",e=>{if(!e.target.closest(".nav"))menu(false)});
 $("copy").addEventListener("click",async e=>{const b=e.currentTarget,o=b.innerHTML;try{await navigator.clipboard.writeText("miquelterreubalaguer@gmail.com");b.textContent=document.documentElement.dataset.l==="es"?"Copiado ✓":"Copiat ✓"}catch(err){b.textContent="miquelterreubalaguer@gmail.com"}setTimeout(()=>b.innerHTML=o,2200)});
 }
 </script>
