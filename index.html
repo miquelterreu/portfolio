@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Miquel Terreu · Marketing</title>
+<meta name="description" content="Estudiant de marketing a Barcelona. Experiència, projectes i CV.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Miquel Terreu · Marketing">
+<meta property="og:description" content="Estudiant de marketing a Barcelona. Experiència, projectes i CV.">
+<meta property="og:url" content="https://miquelterreu.github.io/portfolio/">
+<meta property="og:image" content="https://miquelterreu.github.io/portfolio/miquel.jpg">
 <meta name="claude:search" content="A personal marketing portfolio in Catalan and Spanish, laid out like a campaign brief: name and role, work history, a drinks-brand project for festivals, skills, tools, education, what he is looking for, FAQs and contact. White, black and signal red with big grotesque type. Also known as a CV website or online résumé.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -101,10 +107,12 @@ mark{background:var(--hl);color:#fff;padding:0 .15em;box-decoration-break:clone;
 .v-zh{background:#17694F;color:#fff;min-height:340px;align-content:center;justify-items:center;gap:10px}
 .v-zh .hz{font:700 clamp(120px,14vw,200px)/1 "PingFang SC","Hiragino Sans GB","Noto Sans SC",sans-serif}
 .v-zh .py{font:800 clamp(20px,2.2vw,28px)/1 "Bricolage Grotesque",sans-serif;color:#E5A84E}
-.v-nb{background:#e3170a;color:#fff;min-height:340px;align-content:center;gap:6px}
-.v-nb .km{font:800 clamp(64px,8vw,116px)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em}
-.v-nb .km small{font-size:.32em;letter-spacing:0;margin-left:6px}
-.v-nb .city{font:800 clamp(22px,2.4vw,30px)/1 "Bricolage Grotesque",sans-serif;text-transform:uppercase;letter-spacing:.08em;opacity:.9}
+.v-nb{background:#e3170a;min-height:440px}
+.v-nb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.v-nb .badge{position:absolute;left:16px;bottom:16px;background:#e3170a;color:#fff;font:800 15px/1 "Bricolage Grotesque",sans-serif;padding:9px 13px;border-radius:99px}
+.pj .gal{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:6px;background:var(--ink)}
+.pj .gal img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.pj .gal img.wide{grid-column:1/-1;aspect-ratio:auto;height:auto}
 /* experience */
 .xp{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .xp>li{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
@@ -190,7 +198,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
     </div>
     <div class="photo">
-      <img src="miquel.jpg" alt="Miquel Terreu" width="324" height="324">
+      <img src="miquel.jpg" alt="Miquel Terreu" width="800" height="800">
       <span class="sticker">Barcelona</span>
       <div class="label"><span lang="ca">Grau en Marketing</span><span lang="es">Grado en Marketing</span><small>EUM · UdG</small></div>
     </div>
@@ -270,12 +278,18 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
       </article>
       <article class="pj">
-        <div class="vis v-nb" aria-hidden="true"><span class="km">42,195<small>km</small></span><span class="city">València</span></div>
+        <div class="vis v-nb"><img src="nb-equip.jpg" alt="Equip de New Balance a l'estand de la Marató de València" width="1050" height="1400" loading="lazy"><span class="badge">42,195 km · València</span></div>
         <div class="txt">
           <span class="meta">New Balance · <span lang="ca">Marató de València</span><span lang="es">Maratón de Valencia</span></span>
           <h3><span lang="ca">Activació de marca</span><span lang="es">Activación de marca</span></h3>
           <p><span lang="ca">Participació en l'activació de New Balance durant la Marató de València, treballant amb un equip internacional de diferents països europeus. Assessorament de producte especialitzat en running i contacte directe amb consumidors en un dels principals esdeveniments esportius de la marca.</span><span lang="es">Participación en la activación de New Balance durante el Maratón de Valencia, trabajando con un equipo internacional de distintos países europeos. Asesoramiento de producto especializado en running y contacto directo con consumidores en uno de los principales eventos deportivos de la marca.</span></p>
           <div class="tags"><span lang="ca">Activació de marca</span><span lang="es">Activación de marca</span><span>Running</span><span lang="ca">Equip internacional</span><span lang="es">Equipo internacional</span><span lang="ca">Atenció al client</span><span lang="es">Atención al cliente</span></div>
+        </div>
+        <div class="gal">
+          <img src="nb-entrada.jpg" alt="Entrada de l'estand de New Balance" width="1050" height="1400" loading="lazy">
+          <img src="nb-estand.jpg" alt="Estand de New Balance amb les sabatilles de running" width="1050" height="1400" loading="lazy">
+          <img src="nb-expo.jpg" alt="Entrada a l'Expo 42K de la Marató de València" width="1050" height="1400" loading="lazy">
+          <img class="wide" src="nb-equip-gran.jpg" alt="Tot l'equip de New Balance de la Marató de València" width="1400" height="634" loading="lazy">
         </div>
       </article>
       <article class="pj">
