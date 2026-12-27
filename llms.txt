@@ -1,0 +1,23 @@
+# Miquel Terreu
+
+> Estudiante del Grado en Marketing en la Escola Universitària Mediterrani (EUM), centro adscrito a la Universitat de Girona, y Sales Associate en New Balance Barcelona. Este es su portfolio: proyectos de marca, experiencia y CV, en catalán y en castellano.
+
+- Ciudad: Barcelona
+- Formación: Grado en Marketing (EUM, en curso desde 2025), CFGS de Marketing y Publicidad (Institut dels Aliments de Barcelona, 2023–2025), CFGM de Actividades Comerciales (La Salle Barceloneta, 2021–2023)
+- Experiencia: New Balance (desde abril de 2025), TOUR21 (prácticas de marketing y comunicación, 2024–2025), 24Segons (2023–2024), Kikas Project (prácticas Erasmus+ en Atenas, 2023)
+- Idiomas: catalán y castellano nativos, inglés B1
+
+## Portfolio
+
+- [Portfolio en castellano](https://miquelterreu.github.io/portfolio/es/): quién es, experiencia, proyectos, habilidades y contacto
+- [Portafolis en català](https://miquelterreu.github.io/portfolio/): la mateixa informació en català
+
+## Proyectos
+
+- [PÁRTELO](https://miquelterreu.github.io/portfolio/es/partelo/): caso de branding universitario de un spritz con cava de dos sabores para gente de 18 a 28 años, con nombre, gama, precios y una acción para un festival
+- [¡Aprueba Chino!](https://miquelterreu.github.io/portfolio/es/aprueba-chino/): web para estudiar chino con audio, flashcards, dictados y modelos de examen, hecha con ayuda de IA
+
+## Perfiles
+
+- [LinkedIn](https://www.linkedin.com/in/miquelterreu/)
+- [GitHub](https://github.com/miquelterreu)
