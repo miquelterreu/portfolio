@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¡Aprueba Chino!, una web para estudiar chino | Miquel Terreu</title>
+<meta name="description" content="Cómo hice ¡Aprueba Chino!, una web para estudiar chino con audio, flashcards, dictados y modelos de examen, creada con Claude, ChatGPT y Gemini.">
+<meta name="author" content="Miquel Terreu">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://miquelterreu.github.io/portfolio/es/aprueba-chino/">
+<link rel="alternate" hreflang="ca" href="https://miquelterreu.github.io/portfolio/aprueba-chino/">
+<link rel="alternate" hreflang="es" href="https://miquelterreu.github.io/portfolio/es/aprueba-chino/">
+<link rel="alternate" hreflang="x-default" href="https://miquelterreu.github.io/portfolio/es/aprueba-chino/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Miquel Terreu">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="ca_ES">
+<meta property="og:title" content="¡Aprueba Chino!, una web para estudiar chino | Miquel Terreu">
+<meta property="og:description" content="Cómo hice ¡Aprueba Chino!, una web para estudiar chino con audio, flashcards, dictados y modelos de examen, creada con Claude, ChatGPT y Gemini.">
+<meta property="og:url" content="https://miquelterreu.github.io/portfolio/es/aprueba-chino/">
+<meta property="og:image" content="https://miquelterreu.github.io/portfolio/og-aprueba-chino.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logotipo de Aprueba Chino">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&amp;family=Inter:wght@400;500;700;800&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&amp;family=Inter:wght@400;500;700;800&amp;display=swap"></noscript>
+<style>@font-face{font-family:BGF;font-weight:800;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Liberation Sans Bold");size-adjust:95%}@font-face{font-family:BGF;font-weight:500;src:local("Arial"),local("ArialMT"),local("Roboto"),local("Liberation Sans");size-adjust:104%}@font-face{font-family:IF;font-weight:400 500;src:local("Arial"),local("ArialMT"),local("Roboto"),local("Liberation Sans");size-adjust:105.4%}@font-face{font-family:IF;font-weight:700 800;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Liberation Sans Bold");size-adjust:102%}:root{color-scheme:light dark;--paper:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#0e0e0e,#ffffff);--mut:light-dark(#555,#b3b3b3);--line:light-dark(#e3e3e3,#2a2a2a);--card:light-dark(#f5f5f5,#191919);--blue:light-dark(#e3170a,#ff4436);--red-s:light-dark(#d41508,#ff4436);--hl:#e3170a;--dis:"Bricolage Grotesque",BGF,Inter,sans-serif;--txt:Inter,IF,system-ui,sans-serif}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--txt);overflow-x:clip}h1,h2,h3{font-family:var(--dis);font-weight:800;letter-spacing:-.03em;line-height:.95;margin:0}a{color:inherit}button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.in{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}mark{background:var(--hl);color:#fff;padding:.02em .18em;border-radius:.12em;line-height:1.5;box-decoration-break:clone;-webkit-box-decoration-break:clone}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.skip{position:absolute;left:16px;top:-80px;z-index:30;background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:99px;font-weight:800}.skip:focus{top:12px}.top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px}.logo{font:800 20px/1 var(--dis);letter-spacing:-.02em;text-decoration:none;padding-block:12px}.logo i{font-style:normal;color:var(--blue)}.nav{display:flex;gap:6px;align-items:center}.links{display:flex;gap:6px;align-items:center}.burger{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:99px;background:transparent;color:var(--ink);font-weight:800;font-size:15px}.burger svg{display:block}.links a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 12px;border-radius:99px}.links a:hover{background:var(--card)}.lang{display:flex;border:2px solid var(--ink);border-radius:99px;padding:3px}.lang a{display:grid;place-items:center;min-height:38px;min-width:48px;border-radius:99px;font-weight:800;font-size:15px;line-height:1;text-decoration:none}.lang a[aria-current]{background:var(--ink);color:var(--paper)}.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(28px,6vw,80px) clamp(32px,5vw,64px)}.hero h1{font-size:clamp(72px,12.5vw,188px)}.hero h1 span{display:block}.hero h1 .b{color:var(--blue)}.role{font-size:clamp(20px,2.3vw,28px);line-height:1.35;font-weight:500;margin:24px 0 0;max-width:19.4em}.role b{font-weight:800}.role mark{white-space:nowrap}.sub{margin:12px 0 0;color:var(--mut);font-size:18px}.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:99px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);transition:transform .15s}.btn.alt{background:transparent;color:var(--ink)}.btn:hover{transform:translateY(-2px)}.photo{position:relative;justify-self:center;width:min(100%,400px)}.photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid var(--ink)}.label{position:absolute;left:-14px;bottom:28px;background:#0e0e0e;color:#fff;border-radius:14px;padding:12px 16px;font-weight:800;font-size:15px;line-height:1.3;transform:rotate(-3deg);box-shadow:0 10px 24px -10px rgb(0 0 0/.45)}.label small{display:block;font-weight:600;opacity:.85}.sticker{position:absolute;right:-12px;top:22px;background:#fff;color:#111;border:2px solid #111;border-radius:99px;padding:8px 14px;font-weight:800;font-size:14px;transform:rotate(5deg)}.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-bottom:clamp(40px,6vw,72px)}.nums div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px 18px 20px}.nums b{display:block;font:800 clamp(36px,4.4vw,56px)/1 var(--dis);letter-spacing:-.03em;color:var(--blue)}.nums span{font-weight:600;font-size:15px;color:var(--mut)}.tick{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;height:60px}.tick div{display:inline-flex;gap:36px;padding:16px 0;animation:run 30s linear infinite;font:800 28px/1 var(--dis);letter-spacing:-.02em}.tick i{color:#e3170a;font-style:normal}@keyframes run{to{transform:translateX(-50%)}}.sec{padding-block:clamp(56px,8vw,104px);border-top:2px solid var(--line)}.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}.sec h2{font-size:clamp(46px,7vw,96px)}.head p{margin:0;color:var(--mut);font-size:18px;max-width:29em}.kick{display:flex;gap:10px;align-items:center;font:800 15px/1.6 var(--txt);letter-spacing:0;color:var(--blue);margin-bottom:16px}.kick b{font:800 13px/1 var(--txt);border:2px solid currentColor;border-radius:99px;padding:5px 9px}.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}.about h2,.next h2{margin-bottom:24px}.big{font:500 clamp(24px,2.7vw,34px)/1.3 var(--dis);letter-spacing:-.015em;margin:0}.story{display:grid;gap:14px;color:var(--mut);font-size:18px}.story p{margin:0}.facts{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}.facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.facts b{font-weight:800}.facts span{color:var(--mut);text-align:right}.projs{display:grid;gap:20px}.pj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border:2px solid var(--ink);border-radius:28px;overflow:hidden;background:var(--card)}.vis{position:relative;display:grid;place-items:center;overflow:hidden}.pj .vis{min-height:340px}.pj .txt{padding:clamp(22px,3vw,40px);display:grid;gap:16px;align-content:start}.pj h3{font-size:clamp(36px,4.2vw,56px)}.meta{font-weight:800;font-size:14px;color:var(--red-s)}.pj p{margin:0;color:var(--mut)}.pj dl{margin:0;display:grid;gap:10px}.pj dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding-top:10px}.pj dt{font-weight:800;font-size:15px}.pj dd{margin:0;color:var(--mut);font-size:16px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{border:2px solid var(--line);border-radius:99px;font-weight:700;font-size:14px;padding:5px 12px}.pj .ctas{margin-top:0}.v-partelo{background:#0e0e0e;color:#fff;place-items:end center}.v-partelo .wm{position:absolute;left:0;right:0;top:9%;text-align:center;font:800 clamp(64px,8.6vw,124px)/.9 var(--dis);letter-spacing:-.05em;color:#fff;white-space:nowrap}.v-partelo .wm i{font-style:normal;color:#e4df2c}.v-partelo img{position:relative;z-index:1;height:72%;max-height:330px;width:auto;margin-bottom:6%;filter:drop-shadow(0 24px 30px rgb(0 0 0/.6))}.v-zh{background:#f8f9f5;padding:clamp(20px,4vw,48px)}.v-zh img{display:block;width:100%;max-width:520px;height:auto;aspect-ratio:1400/467}.v-nb{background:#e3170a}.v-nb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}.badge{position:absolute;left:16px;bottom:16px;background:#e3170a;color:#fff;font:800 15px/1 var(--dis);padding:9px 13px;border-radius:99px}.gal{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:6px;background:var(--ink)}.gal img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 40%;border-radius:10px}.gal img.wide{grid-column:1/-1;aspect-ratio:1400/633}.xp{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}.xp>li{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}.xp .when{font-weight:800;font-size:15px;color:var(--blue)}.xp h3{font-size:clamp(28px,3vw,38px)}.xp .what{display:block;font-weight:700;margin-top:8px}.xp .where{color:var(--mut);font-size:15px}.xp ul{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--mut)}.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.box{border:2px solid var(--line);border-radius:22px;background:var(--card);padding:24px;display:grid;gap:14px;align-content:start}.box h3{font-size:30px}.box p{margin:0;color:var(--mut)}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border-radius:99px;border:2px solid var(--ink);font-weight:700;font-size:15px;padding:6px 13px}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.row:last-child{border-bottom:0}.row b,.facts b{min-width:min-content}.facts b{flex:none;max-width:50%}.row b{font-weight:800}.row span{color:var(--mut);text-align:right}.tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.tools li{display:flex;align-items:center;gap:12px;background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 12px;font-weight:800;transition:transform .15s,border-color .15s}.tools li:hover{transform:translateY(-3px);border-color:#e3170a}.tools svg{flex:none}.next{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}.next .try{margin:0 0 14px;font-weight:700}.paths{list-style:none;margin:0;padding:0;display:grid;gap:10px}.paths li{display:flex;gap:14px;align-items:center;background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:14px 18px;font-weight:700}.paths li>b:first-child{font:800 26px/1 var(--dis);color:var(--blue);min-width:30px}.go{background:#e3170a;color:#fff;border-top:0}.go h2{font-size:clamp(50px,max(15vw,min(17vw,64px)),210px);line-height:.85}.go p{font-size:20px;max-width:25.2em;margin:20px 0 0}.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:36px}.cc{background:#fff;color:#111;border-radius:20px;padding:20px 22px;display:grid;gap:6px;text-decoration:none;transition:transform .15s}.cc:hover{transform:translateY(-3px)}.cc small{font-weight:800;color:#d41508;font-size:14px}.cc b{font-size:clamp(17px,1.8vw,21px);overflow-wrap:anywhere}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.copy{display:inline-flex;align-items:center;gap:6px;min-height:46px;border:2px solid #fff;background:transparent;color:#fff;border-radius:99px;padding:0 18px;font-weight:800;font-size:15px;text-decoration:none}.go :focus-visible{outline-color:#fff}footer{background:var(--ink);color:var(--paper);font-size:14px;padding-block:16px}footer .in{display:flex;justify-content:space-between;gap:4px 24px;flex-wrap:wrap}footer nav{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}footer span,footer a{display:inline-block;padding-block:6px}.crumb{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:15px;color:var(--mut);padding-top:clamp(4px,1.5vw,16px)}.crumb a{font-weight:700;color:var(--ink)}.chero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border:2px solid var(--ink);border-radius:28px;overflow:hidden;margin-top:18px}.ct{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(36px,6vw,96px);padding:clamp(22px,3.6vw,44px)}.ct .kick{margin:0;color:inherit;font-size:15px}.ct h1{font-size:clamp(60px,10vw,124px)}.ct h1 i{font-style:normal;color:#e4df2c}.ct h1 small{display:block;font:800 clamp(22px,2.5vw,32px)/1.15 var(--dis);letter-spacing:-.02em;margin-top:.8em;max-width:14em}.c-p{background:#0e0e0e;color:#fff}.c-z{background:#f8f9f5;color:#0e0e0e}.ct.c-z h1{font-size:clamp(52px,8.6vw,106px)}.im{position:relative;min-height:clamp(300px,42vw,540px)}.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.im.l img{object-position:0 0}.intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:clamp(36px,5vw,64px) clamp(44px,6vw,80px)}.intro .by{margin:20px 0 0;font-size:15px;color:var(--mut)}.cs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,5vw,72px);align-items:start}.case .sec{padding-block:clamp(44px,6vw,80px)}.case .sec h2{font-size:clamp(34px,4.6vw,60px);line-height:1}.case .go h2{font-size:clamp(50px,max(15vw,min(17vw,64px)),210px);line-height:.85}.body{display:grid;gap:18px;font-size:18px;color:var(--mut)}.body p{margin:0;max-width:39em}.body b,.body strong,.body h3{color:var(--ink)}.body h3{font-size:26px;margin-top:8px}.body .ctas{margin-top:6px}.points{margin:0;padding:0;list-style:none;display:grid;border-top:2px solid var(--ink)}.points li{padding:14px 0;border-bottom:1px solid var(--line)}.data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.data div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px 18px 20px;font-size:16px;line-height:1.45}.data b{display:block;font:800 clamp(36px,4.4vw,56px)/1 var(--dis);letter-spacing:-.03em;color:var(--blue);margin-bottom:8px}.data a{display:inline-block;margin-top:8px;font-size:15px;font-weight:700;color:var(--ink)}.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,48px)}.duo.w{grid-template-columns:minmax(0,1.9fr) minmax(0,.71fr)}figure{margin:0}figcaption{font-size:15px;color:var(--mut);margin-top:10px;line-height:1.4}.shot{display:block;width:100%;height:auto;border:2px solid var(--ink);border-radius:20px}.duo .shot{height:100%;object-fit:cover}.duo figure{display:grid;grid-template-rows:minmax(0,1fr) auto}.bot{display:grid;place-items:center;background:#0e0e0e;border-radius:18px;padding:18px 8px}.bot img{display:block;width:min(74%,150px);height:auto}.pack img{width:min(82%,420px)}.pack{height:100%;border-radius:20px}table{width:100%;border-collapse:collapse;font-size:17px}caption{text-align:left;font-size:15px;padding-bottom:10px}th,td{text-align:left;vertical-align:top;padding:14px 12px 14px 0;border-bottom:1px solid var(--line)}thead th{color:var(--ink);font-weight:800;font-size:15px;border-bottom:2px solid var(--ink);padding-top:0}tbody th{color:var(--ink);font-weight:800}tbody th small{display:block;font-weight:400;font-size:15px;color:var(--mut);line-height:1.45;margin-top:4px}td{white-space:nowrap;color:var(--ink);font-weight:700}td:last-child,thead th:last-child{padding-right:0;text-align:right}.paths.long li{align-items:start;font-weight:400;color:var(--mut)}.note{font-size:15px}.pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pager a{display:grid;gap:4px;border:2px solid var(--ink);border-radius:20px;background:var(--card);padding:20px 22px;text-decoration:none;transition:transform .15s}.pager a:hover{transform:translateY(-3px)}.pager small{font-weight:800;font-size:14px;color:var(--red-s)}.pager b{font:800 clamp(22px,2.6vw,32px)/1.1 var(--dis);letter-spacing:-.02em}@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}.hero,.about,.next,.pj,.intro,.cs,.chero{grid-template-columns:minmax(0,1fr)}.ct h1{font-size:clamp(50px,17.5vw,150px)}.ct.c-z h1{font-size:clamp(44px,15vw,128px)}.im{min-height:clamp(300px,92vw,620px)}.im.l{min-height:clamp(220px,58vw,480px)}.head{grid-template-columns:minmax(0,1fr)}.photo{width:min(80%,340px)}.burger{display:inline-flex}.links{display:none;position:absolute;z-index:20;top:calc(100% - 6px);left:max(5vw,16px);right:max(5vw,16px);flex-direction:column;align-items:stretch;gap:2px;background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:8px;box-shadow:0 18px 40px -18px rgb(0 0 0/.5)}.links.open{display:flex}.links a{padding:14px 16px;font-size:17px}.xp>li{grid-template-columns:minmax(0,1fr);gap:10px}.pj .vis{min-height:260px}}@media(max-width:640px){.logo{font-size:18px}.lang a{min-width:42px}.burger .bl{display:none}.burger{padding:0 11px}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools li{padding:8px;gap:8px;font-size:15px}.tools svg{width:32px;height:32px}body{font-size:16px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.side,.cgrid,.pager{grid-template-columns:minmax(0,1fr)}.tick{height:54px}.tick div{font-size:22px}.pj dl div{grid-template-columns:minmax(0,1fr);gap:2px}.label{left:-6px}.sticker{right:-6px}.body{font-size:17px}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.duo,.duo.w{grid-template-columns:minmax(0,1fr)}.duo .shot{height:auto}}@media(max-width:420px){.data{grid-template-columns:minmax(0,1fr)}.tools li{padding:8px 6px;gap:6px;font-size:14px}.tools svg{width:28px;height:28px}}@media(max-width:350px){.tools{grid-template-columns:minmax(0,1fr)}}@media(prefers-reduced-motion:reduce){.tick div{animation:none}html{scroll-behavior:auto}.btn,.cc,.pager a,.tools li{transition:none}}@media print{.tick,.nav,.skip{display:none}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://miquelterreu.github.io/portfolio/es/aprueba-chino/#articulo","mainEntityOfPage":"https://miquelterreu.github.io/portfolio/es/aprueba-chino/","url":"https://miquelterreu.github.io/portfolio/es/aprueba-chino/","headline":"¡Aprueba Chino!, una web para estudiar chino","description":"Cómo hice ¡Aprueba Chino!, una web para estudiar chino con audio, flashcards, dictados y modelos de examen, creada con Claude, ChatGPT y Gemini.","inLanguage":"es","image":["https://miquelterreu.github.io/portfolio/og-aprueba-chino.jpg"],"datePublished":"2026-12-28","dateModified":"2026-12-28","keywords":["chino","EdTech","IA aplicada","desarrollo web"],"author":{"@type":"Person","@id":"https://miquelterreu.github.io/portfolio/#miquel-terreu","name":"Miquel Terreu","url":"https://miquelterreu.github.io/portfolio/","sameAs":["https://www.linkedin.com/in/miquelterreu/"]},"about":{"@type":"WebSite","name":"¡Aprueba Chino!","url":"https://miquelterreu.github.io/CHINO/"},"isPartOf":{"@type":"WebSite","@id":"https://miquelterreu.github.io/portfolio/#web","url":"https://miquelterreu.github.io/portfolio/","name":"Miquel Terreu"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Miquel Terreu","item":"https://miquelterreu.github.io/portfolio/es/"},{"@type":"ListItem","position":2,"name":"¡Aprueba Chino!","item":"https://miquelterreu.github.io/portfolio/es/aprueba-chino/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="in top" id="top">
+  <a class="logo" href="../">Miquel<i>.</i>Terreu</a>
+  <nav class="nav" aria-label="Menú principal">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="bl">Menú</span><span class="sr">Abre el menú</span></button>
+    <div class="links" id="menu">
+      <a href="../#experiencia">Experiencia</a>
+      <a href="../#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="lang" role="group" aria-label="Idioma"><a href="../../aprueba-chino/" hreflang="ca" lang="ca">CA<span class="sr"> català</span></a><a href="./" hreflang="es" lang="es" aria-current="true">ES<span class="sr"> castellano</span></a></div>
+  </nav>
+</header>
+<main id="main" class="case">
+<article>
+<div class="in">
+  <nav class="crumb" aria-label="Ruta de la página"><a href="../">Miquel Terreu</a> <span aria-hidden="true">/</span> <a href="../#proyectos">Proyectos</a> <span aria-hidden="true">/</span> <span aria-current="page">¡Aprueba Chino!</span></nav>
+  <div class="chero">
+    <div class="ct c-z">
+      <p class="kick">Proyecto personal · Chino en la universidad</p>
+      <h1>¡Aprueba Chino! <small>Una web para estudiar chino, hecha con ayuda de IA</small></h1>
+    </div>
+    <div class="im l"><img src="../../aprueba-chino-inici-1440.webp" srcset="../../aprueba-chino-inici-800.webp 800w,../../aprueba-chino-inici-1440.webp 1440w" sizes="(max-width:900px) 92vw,820px" alt="Pantalla de inicio de ¡Aprueba Chino! con el repaso del día y los seis temas" width="1440" height="945" fetchpriority="high"></div>
+  </div>
+  <div class="intro">
+    <div>
+      <p class="big">¡Aprueba Chino! es una web para <mark>estudiar chino con audio</mark>, tarjetas y exámenes de prueba. La hice para resolver un problema que tenía en clase, y ahora también la usan compañeros.</p>
+      <p class="by">Por <a href="../">Miquel Terreu</a> · Actualizado el <time datetime="2026-12-28">28 de diciembre de 2026</time></p>
+    </div>
+    <ul class="facts">
+      <li><b>Qué es</b> <span>Plataforma web para estudiar chino</span></li>
+      <li><b>Contenido</b> <span>Temas 1 a 6</span></li>
+      <li><b>Quién la usa</b> <span>Yo y compañeros de clase</span></li>
+      <li><b>Acceso</b> <span>Gratis y sin registro</span></li>
+      <li><b>Año</b> <span>2026</span></li>
+    </ul>
+  </div>
+</div>
+<section class="sec">
+  <div class="in cs">
+    <h2>El problema: estudiar chino sin audio</h2>
+    <div class="body">
+      <p>En la asignatura de chino no teníamos audios ni forma de practicar los caracteres y la pronunciación fuera de clase.</p>
+      <p>En chino eso pesa mucho: el carácter no te dice claramente cómo suena y, si cambias el tono, cambias la palabra.</p>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="in">
+    <div class="cs">
+      <h2>La solución: qué se puede practicar</h2>
+      <div class="body">
+        <ul class="points">
+          <li><strong>Diccionario con audio.</strong> Las palabras de cada tema, con la pronunciación.</li>
+          <li><strong>Flashcards.</strong> Las que no te sabes vuelven a salir enseguida. Las que aciertas vuelven a los 3 días, y después a los 7, 14 y 30.</li>
+          <li><strong>Dictados.</strong> Escuchas una palabra y la escribes en pinyin o en caracteres. Se corrige al momento.</li>
+          <li><strong>Diálogos e historias.</strong> Para leer y escuchar el vocabulario dentro de una conversación.</li>
+          <li><strong>Gramática.</strong> Apuntes de cada tema y un entrenador con ejercicios.</li>
+          <li><strong>Exámenes.</strong> Modelos de examen, examen oral, simulacro y un repaso para el día antes.</li>
+        </ul>
+        <p>El progreso se guarda en el navegador de cada uno. La web no pide datos ni usa cookies.</p>
+      </div>
+    </div>
+    <div class="duo">
+      <figure><img class="shot" src="../../aprueba-chino-flashcards-1200.webp" srcset="../../aprueba-chino-flashcards-600.webp 600w,../../aprueba-chino-flashcards-1200.webp 1200w" sizes="(max-width:640px) 92vw,(max-width:1200px) 45vw,540px" alt="Pantalla de flashcards de ¡Aprueba Chino!" width="1200" height="830" loading="lazy"><figcaption>Flashcards: eliges las palabras y cómo quieres que te pregunten</figcaption></figure>
+      <figure><img class="shot" src="../../aprueba-chino-dictat-1200.webp" srcset="../../aprueba-chino-dictat-600.webp 600w,../../aprueba-chino-dictat-1200.webp 1200w" sizes="(max-width:640px) 92vw,(max-width:1200px) 45vw,540px" alt="Pantalla de dictado de ¡Aprueba Chino!" width="1200" height="830" loading="lazy"><figcaption>Dictado: escuchas la palabra y la escribes</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="in cs">
+    <h2>Cómo está hecha</h2>
+    <div class="body">
+      <p>Con inteligencia artificial: Claude, ChatGPT y Gemini para crear la web y el contenido, y VoiceStudio para las voces.</p>
+      <div class="chips"><span>Claude</span> <span>ChatGPT</span> <span>Gemini</span> <span>VoiceStudio</span></div>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="in cs">
+    <h2>El resultado</h2>
+    <div class="body">
+      <p>La uso para preparar los exámenes y también la usan compañeros de clase.</p>
+      <div class="ctas"><a class="btn" href="https://miquelterreu.github.io/CHINO/" target="_blank" rel="noopener">Abre la plataforma <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </div>
+</section>
+</article>
+<section class="sec" aria-label="Más proyectos">
+  <div class="in pager">
+    <a href="../partelo/"><small>Otro proyecto</small><b>PÁRTELO <span aria-hidden="true">→</span></b></a>
+    <a href="../"><small>Vuelve al inicio</small><b>Portfolio de Miquel Terreu <span aria-hidden="true">→</span></b></a>
+  </div>
+</section>
+<section class="sec go" id="contacto" data-alt="contacte">
+  <div class="in">
+    <h2>¿Hablamos?</h2>
+    <p>Si tienes una oportunidad de marketing, me encantará escucharte.</p>
+    <div class="cgrid">
+      <a class="cc" href="mailto:miquelterreubalaguer@gmail.com"><small>Email</small><b>miquelterreubalaguer@gmail.com</b></a>
+      <a class="cc" href="https://www.linkedin.com/in/miquelterreu/" target="_blank" rel="me noopener"><small>LinkedIn</small><b>/in/miquelterreu <span aria-hidden="true">↗</span></b></a>
+    </div>
+    <div class="acts"><a class="copy" href="../../cv-miquel-terreu-es.pdf" download target="_blank" rel="noopener">Descarga el CV <span aria-hidden="true">↓</span></a><button class="copy" id="copy" type="button" hidden>Copia el email</button></div>
+  </div>
+</section>
+</main>
+<footer><div class="in"><span>Miquel Terreu · Barcelona · Actualizado el <time datetime="2026-12-28">28 de diciembre de 2026</time></span><nav aria-label="Pie de página"><a href="../partelo/">PÁRTELO</a><a href="#top">Vuelve arriba <span aria-hidden="true">↑</span></a></nav></div></footer>
+<script>(()=>{
+const d=document,$=i=>d.getElementById(i),es=d.documentElement.lang==="es";
+const k=$("tick");
+if(k){const t=["New Balance","TOUR21","24Segons","Kikas Project","EUM","PÁRTELO","Barcelona",es?"Atenas":"Atenes"].map(x=>`<span>${x}</span><i>✦</i>`).join("");k.innerHTML=t+t+t+t}
+const b=d.querySelector(".burger"),m=$("menu"),menu=o=>{m.classList.toggle("open",o);b.setAttribute("aria-expanded",o)};
+b.addEventListener("click",()=>menu(b.getAttribute("aria-expanded")!=="true"));
+m.addEventListener("click",e=>{if(e.target.closest("a"))menu(false)});
+d.addEventListener("keydown",e=>{if(e.key==="Escape"&&b.getAttribute("aria-expanded")==="true"){menu(false);b.focus()}});
+d.addEventListener("click",e=>{if(!e.target.closest(".nav"))menu(false)});
+const c=$("copy"),M="miquelterreubalaguer@gmail.com",o=c.textContent;c.hidden=false;
+c.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(M);c.textContent=es?"Copiado ✓":"Copiat ✓"}catch(e){c.textContent=M}setTimeout(()=>c.textContent=o,2200)});
+const g=d.querySelector(".lang a:not([aria-current])"),s=[...d.querySelectorAll("section[data-alt]")];
+g.addEventListener("click",()=>{const a=s.filter(x=>x.getBoundingClientRect().top<innerHeight*.4).pop();g.hash=a?a.dataset.alt:""});
+})()</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dc5290b18942478f8a872f9c227d5f15"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
